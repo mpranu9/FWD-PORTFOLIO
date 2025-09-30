@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maddala Praneetha — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #0f1724;
+      --card: #0b1220;
+      --muted: #98a0b3;
+      --accent: #6ee7b7;
+      --glass: rgba(255,255,255,0.04);
+      --glass-2: rgba(255,255,255,0.02);
+      --max-width: 1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;color:#e6eef8;background:linear-gradient(180deg,var(--bg),#071022);-webkit-font-smoothing:antialiased}
+    .wrap{max-width:var(--max-width);margin:36px auto;padding:24px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .avatar{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:grid;place-items:center;color:#042027;font-weight:800}
+    .brand h1{margin:0;font-size:20px}
+    nav{display:flex;gap:12px;flex-wrap:wrap}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600}
+    nav a:hover{color:#fff;background:var(--glass)}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:28px;margin-top:28px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border-radius:16px;padding:22px;box-shadow:0 6px 18px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+    .intro h2{margin:0 0 8px 0;font-size:28px}
+    .intro p{margin:0;color:var(--muted);line-height:1.5}
+    .cta{margin-top:18px;display:flex;gap:12px}
+    .btn{padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:700}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#60a5fa);color:#042027}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    /* Side card */
+    .profile{display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center}
+    .profile .name{font-weight:800;font-size:18px}
+    .profile .role{color:var(--muted);font-weight:600}
+    .socials{display:flex;gap:10px}
+    .socials a{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:10px;background:var(--glass-2);text-decoration:none;color:var(--muted);font-weight:700}
+
+    /* Projects */
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:20px}
+    .project-card{padding:14px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.015),transparent);border:1px solid rgba(255,255,255,0.02)}
+    .project-card h3{margin:0 0 6px 0}
+    .tags{display:flex;gap:8px;flex-wrap:wrap}
+    .tag{font-size:12px;padding:6px 8px;border-radius:8px;background:rgba(255,255,255,0.02);color:var(--muted)}
+
+    /* Skills */
+    .skills{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .skill{display:flex;flex-direction:column;gap:6px}
+    .bar{height:10px;border-radius:999px;background:var(--glass);overflow:hidden}
+    .bar > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#60a5fa);width:40%}
+
+    /* Contact */
+    form{display:flex;flex-direction:column;gap:10px}
+    input,textarea{background:transparent;border:1px solid rgba(255,255,255,0.04);padding:10px;border-radius:8px;color:#eaf6ff}
+    input::placeholder,textarea::placeholder{color:var(--muted)}
+    .success{padding:12px;border-radius:10px;background:linear-gradient(90deg,#073b2f,#052b44);color:var(--accent);display:none}
+
+    footer{margin-top:32px;color:var(--muted);text-align:center}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .projects{grid-template-columns:1fr}
+      .skills{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="avatar">C</div>
+        <div>
+          <h1>Maddala Praneetha.</h1>
+          <div style="font-size:12px;color:var(--muted)"> CSE Graduate | Python, ML, Cloud, SQL | Open to IT, Data & Support Roles.</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="card intro">
+          <h2>Hi, I'm <span style="color:var(--accent)">Maddala Praneetha</span> — Python, ML, Cloud, SQL | Passionate About Innovation, Data-Driven Solutions & Collaborative Tech.</h2>
+          <p>
+            💻 I am a Computer Science Engineering graduate with a strong interest in technology, data, and problem-solving. Over the past year, I have completed multiple virtual internships in areas like Machine Learning, Cloud Computing, Cybersecurity, Networking, and Data Analytics, gaining practical exposure to real-world tools and industry workflows.<br>
+
+            🌱 I have worked on academic and internship-based projects, including a Parkinson’s Disease Detection model using ML and a Face Recognition-based Attendance System. Through these experiences, I’ve developed skills in Python, SQL, Excel, Web Development, and cloud platforms like AWS and Azure.<br>
+
+            📍 I am enthusiastic about learning, open to new challenges, and eager to contribute to a growing tech team. Whether it's a role in IT support, data operations, software, or quality analysis, I’m ready to start my professional journey and grow with purpose.<br>
+
+            🤝I look forward to collaborating with professionals in a dynamic environment focused on growth and technological advancement.
+          </p>
+          <div class="cta">
+            <button class="btn btn-primary" id="downloadResume">View Resume</button>
+            <a class="btn btn-ghost" href="#projects">See projects</a>
+          </div>
+
+          <div style="margin-top:18px">
+            <h3 style="margin:0 0 8px 0">Selected Projects</h3>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <div class="tag">Parkinson's Detection Using Machine Learning</div>
+              <div class="tag">Number Guessing Game(Python)</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card profile">
+          <div class="name">Maddala Praneetha.</div>
+          <div class="role">CSE Graduate | Python, ML, Cloud, SQL.</div>
+          <div style="font-size:13px;color:var(--muted)">• Anakapalle, India. <br>• Open to IT, Data & Support Roles.</div>
+
+          <div class="socials" style="margin-top:8px">
+            <a href="https://github.com/mpranu9" title="GitHub">GH</a>
+            <a href="https://www.linkedin.com/in/maddala-praneetha-056522271/" title="LinkedIn">IN</a>
+          </div>
+
+          <div style="margin-top:12px;width:100%">
+            <div style="font-size:13px;margin-bottom:6px;color:var(--muted)">Contact</div>
+            <div style="font-weight:700">maddalapraneetha9@gmail.com</div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="projects" style="margin-top:18px">
+        <h2 style="margin:6px 0 12px 0">Projects</h2>
+        <div class="projects">
+          <article class="project-card">
+            <h3>Parkinson's Disease Detection using Machine Learning Algorithm.</h3>
+            <p style="color:var(--muted);margin:6px 0">I leveraged this using Convolutional Neural Networks (CNN), a type of deep learning model known for analyzing images, to detect patterns in spiral drawings. 
+                Our system is trained using a dataset of spiral images from both healthy individuals and patients with Parkinson’s. <br>
+                The CNN learns to identify subtle distortions in the drawings, making it capable of predicting the disease from new inputs. 
+                For comparison, we also implemented traditional machine learning models such as Support Vector Machine (SVM) and Random Forest, but CNN provided superior accuracy.<br>
+                To make our solution user-friendly, we built a simple Streamlit-based web interface where users can upload a spiral image and receive instant predictions.</p>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">ML</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">TensorFlow</span>
+              <span class="tag">PyTorch</span>
+              <span class="tag">Matplotlib</span>
+            </div>
+        <!--    <div style="margin-top:10px;display:flex;gap:8px">
+              <button class="btn btn-ghost" onclick="openProject('parkinson')">View</button>
+              <a class="btn btn-ghost" href="#" onclick="alert('link placeholder')">Code</a>
+            </div> -->
+          </article>
+
+          <article class="project-card">
+            <h3>Number Guessing Game (Python)</h3>
+            <p style="color:var(--muted);margin:6px 0">Developed a console-based Number Guessing Game using Python, where players try to guess a randomly generated number. <br>
+                The game features three difficulty levels—Easy (1–50), Medium (1–100), and Hard (1–200)—allowing users to choose the level of challenge. <br>
+                Implemented core Python concepts such as conditional statements (if-else), loops (while), user input/output, and random number generation. <br>
+                The game provides real-time feedback on guesses (“Too high” or “Too low”) and tracks the number of attempts, enhancing the interactive experience.<br>
+                This project demonstrates problem-solving skills, logical thinking, and proficiency in Python fundamentals.</p>
+            <div class="tags">
+                <span class="tag">Python Basics</span>
+                <span class="tag">Control Flow</span>
+                <span class="tag">Random Number Generation</span>
+                <span class="tag">Problem-Solving & Logical Thinking</span>
+                <span class="tag">User Interaction</span>
+            </div>
+         <!--    <div style="margin-top:10px;display:flex;gap:8px">
+              <button class="btn btn-ghost" onclick="openProject('ecom')">View</button>
+              <a class="btn btn-ghost" href="#" onclick="alert('link placeholder')">Code</a>
+            </div> -->
+          </article>
+
+        <!--  <article class="project-card">
+            <h3>Short Story Series</h3>
+            <p style="color:var(--muted);margin:6px 0">Serialized chapters with engagement hooks and cover design for Pratilipi & Wattpad.</p>
+            <div class="tags"><span class="tag">Writing</span><span class="tag">Marketing</span></div>
+            <div style="margin-top:10px;display:flex;gap:8px">
+              <button class="btn btn-ghost" onclick="openProject('story')">View</button>
+              <a class="btn btn-ghost" href="#" onclick="alert('link placeholder')">Read</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3>Mini Python Projects</h3>
+            <p style="color:var(--muted);margin:6px 0">Beginner-friendly scripts and small apps to learn programming fundamentals.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">Beginners</span></div>
+            <div style="margin-top:10px;display:flex;gap:8px">
+              <button class="btn btn-ghost" onclick="openProject('mini')">View</button>
+              <a class="btn btn-ghost" href="#" onclick="alert('link placeholder')">Code</a>
+            </div>
+          </article> 
+        </div> -->
+      </section>
+
+      <section id="skills" style="margin-top:22px">
+        <h2 style="margin:6px 0 12px 0">Skills</h2>
+        <div class="card">
+          <div class="skills">
+            <div>
+              <div class="skill"><div style="font-weight:700">Python</div><div class="bar"><i style="width:85%"></i></div></div>
+              <div class="skill"><div style="font-weight:700">HTML / CSS / JS</div><div class="bar"><i style="width:75%"></i></div></div>
+              <div class="skill"><div style="font-weight:700">Machine Learning</div><div class="bar"><i style="width:64%"></i></div></div>
+              <div class="skill"><div style="font-weight:700">SQL</div><div class="bar"><i style="width:70%"></i></div></div>
+              <div class="skill"><div style="font-weight:700">Git & GitHub</div><div class="bar"><i style="width:70%"></i></div></div>
+              <div class="skill"><div style="font-weight:700">Android Development</div><div class="bar"><i style="width:60%"></i></div></div>
+              <div class="skill"><div style="font-weight:700">Data Analysis & Visualization</div><div class="bar"><i style="width:75%"></i></div></div>
+              <div class="skill"><div style="font-weight:700">Streamlit</div><div class="bar"><i style="width:80%"></i></div></div>
+              <div class="skill"><div style="font-weight:700">Cloud Computing</div><div class="bar"><i style="width:70%"></i></div></div>
+            <div>   
+              <div class="skill"><div style="font-weight:700">Networking Basics</div><div class="bar"><i style="width:65%"></i></div></div>
+              <div class="skill"><div style="font-weight:700">Process Mining</div><div class="bar"><i style="width:75%"></i></div></div>
+              <div class="skill"><div style="font-weight:700">Digital Marketing</div><div class="bar"><i style="width:72%"></i></div></div>
+              <div class="skill"><div style="font-weight:700">Communication Skills</div><div class="bar"><i style="width:80%"></i></div></div>
+              <div class="skill"><div style="font-weight:700">Soft Skills</div><div class="bar"><i style="width:82%"></i></div></div>
+              <div class="skill"><div style="font-weight:700">Time Management</div><div class="bar"><i style="width:85%"></i></div></div>
+              <div class="skill"><div style="font-weight:700">Analytical Thinking</div><div class="bar"><i style="width:80%"></i></div></div>
+              <div class="skill"><div style="font-weight:700">Microsoft Office</div><div class="bar"><i style="width:85%"></i></div></div>
+            </div>
+        </div>
+        </div>
+      </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contactForm" onsubmit="submitForm(event)">
+        <input id="name" placeholder="Your name" required />
+        <input id="email" type="email" placeholder="Your email" required />
+        <textarea id="message" placeholder="Your message" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <div id="successBox" style="display:none;color:green;margin-top:8px;">
+            Message sent successfully!
+        </div>
+        </form>
+    </section>
+
+    </main>
+
+    <footer>
+      <div>For any queries, Send a meassge kindly!</div>
+    </footer>
+  </div>
+
+  <script>
+    // Smooth scroll for header links
+    document.querySelectorAll('nav a, .btn-ghost[href^="#"]').forEach(el=>{
+      el.addEventListener('click',e=>{
+        const href = el.getAttribute('href');
+        if(href && href.startsWith('#')){
+          e.preventDefault();
+          const target = document.querySelector(href);
+          if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
+        }
+      })
+    })
+
+    // Resume downloads
+    document.getElementById('downloadResume').addEventListener('click',()=>{
+    window.open('resume.pdf', '_blank');
+    });
+
+    function submitForm(e){
+  e.preventDefault(); // stops page reload
+
+  const name = document.getElementById('name').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const msg = document.getElementById('message').value.trim();
+
+  if(!name || !email || !msg){
+    alert('Fill all fields');
+    return;
+  }
+
+  const box = document.getElementById('successBox');
+  box.style.display = 'block';
+
+  setTimeout(()=> box.style.display='none', 4000);
+
+  document.getElementById('contactForm').reset();
+}
